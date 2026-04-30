@@ -97,7 +97,7 @@ I021Task/
 
 ---
 
-## 💡 What I Learned
+## What I Learnt
 
 ### Core Skills Demonstrated
 
