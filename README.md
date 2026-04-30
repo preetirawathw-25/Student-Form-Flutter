@@ -99,19 +99,6 @@ I021Task/
 
 ## What I Learnt
 
-### Core Skills Demonstrated
-
-| Skill | Implementation |
-|-------|----------------|
-| **Android Fundamentals** | Activities, Intents, XML Layouts, ViewBinding |
-| **Firebase Integration** | Realtime Database, CRUD operations, Listeners |
-| **UI/UX Design** | Material Design, DrawerLayout, Navigation |
-| **Data Handling** | ArrayAdapter, ListView, Model classes |
-| **Async Programming** | Firebase ChildEventListener, ValueEventListener |
-| **Build Configuration** | Gradle, Dependencies, ProGuard |
-
-### Key Concepts Applied
-
 - **Authentication Flow** - Custom email/password validation stored in Firebase
 - **Real-time Data Sync** - Live forum updates using Firebase listeners
 - **Navigation** - Activity-based navigation with Intent extras
